@@ -1,0 +1,14 @@
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/bin/Debug/net10.0/VolumeOneInventory.Tests
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/bin/Debug/net10.0/VolumeOneInventory.Tests.deps.json
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/bin/Debug/net10.0/VolumeOneInventory.Tests.runtimeconfig.json
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/bin/Debug/net10.0/VolumeOneInventory.Tests.dll
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/bin/Debug/net10.0/VolumeOneInventory.Tests.pdb
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.AssemblyInfoInputs.cache
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.AssemblyInfo.cs
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.csproj.CoreCompileInputs.cache
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.dll
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/refint/VolumeOneInventory.Tests.dll
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.pdb
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/VolumeOneInventory.Tests.genruntimeconfig.cache
+/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/Debug/net10.0/ref/VolumeOneInventory.Tests.dll

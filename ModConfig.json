@@ -1,0 +1,21 @@
+{
+  "ModId": "LastRecodeAP",
+  "ModName": "Archipelago - Volume 1 Item Logger",
+  "ModAuthor": "fuller",
+  "ModVersion": "1.0.1",
+  "ModDescription": "Logs item and equipment gains in .hack//G.U. Last Recode Vol. 1: Rebirth.",
+  "ModDll": "LastRecodeAP.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "x86/LastRecodeAP.dll",
+  "ModR2RManagedDll64": "x64/LastRecodeAP.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "LastRecodeAP.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [],
+  "OptionalDependencies": [],
+  "SupportedAppId": ["hackgu.exe"],
+  "ProjectUrl": ""
+}

@@ -1,0 +1,54 @@
+/tmp/reloaded-mod-build/LastRecodeAP/Preview.png
+/tmp/reloaded-mod-build/LastRecodeAP/ModConfig.json
+/tmp/reloaded-mod-build/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/reloaded-mod-build/LastRecodeAP/LastRecodeAP.dll
+/tmp/reloaded-mod-build/LastRecodeAP/LastRecodeAP.pdb
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.csproj.AssemblyReference.cache
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.GeneratedMSBuildEditorConfig.editorconfig
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.AssemblyInfoInputs.cache
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.AssemblyInfo.cs
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.csproj.CoreCompileInputs.cache
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.dll
+/home/ifuller/Development/LastRecodeAP/obj/Release/refint/LastRecodeAP.dll
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeAP.pdb
+/home/ifuller/Development/LastRecodeAP/obj/Release/ref/LastRecodeAP.dll
+/tmp/tmp.vNAOfI7WrJ/Mods Test/LastRecodeAP/Preview.png
+/tmp/tmp.vNAOfI7WrJ/Mods Test/LastRecodeAP/ModConfig.json
+/tmp/tmp.vNAOfI7WrJ/Mods Test/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/tmp.vNAOfI7WrJ/Mods Test/LastRecodeAP/LastRecodeAP.dll
+/tmp/tmp.vNAOfI7WrJ/Mods Test/LastRecodeAP/LastRecodeAP.pdb
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeAP/Preview.png
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeAP/ModConfig.json
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeAP/LastRecodeAP.deps.json
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeAP/LastRecodeAP.dll
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeAP/LastRecodeAP.pdb
+/tmp/reloaded-mod-v101/LastRecodeAP/Preview.png
+/tmp/reloaded-mod-v101/LastRecodeAP/ModConfig.json
+/tmp/reloaded-mod-v101/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/reloaded-mod-v101/LastRecodeAP/LastRecodeAP.dll
+/tmp/reloaded-mod-v101/LastRecodeAP/LastRecodeAP.pdb
+/tmp/reloaded-story-test/LastRecodeAP/Preview.png
+/tmp/reloaded-story-test/LastRecodeAP/ModConfig.json
+/tmp/reloaded-story-test/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/reloaded-story-test/LastRecodeAP/LastRecodeAP.dll
+/tmp/reloaded-story-test/LastRecodeAP/LastRecodeAP.pdb
+/tmp/tmp.GW1TfkueRu/LastRecodeAP/Preview.png
+/tmp/tmp.GW1TfkueRu/LastRecodeAP/ModConfig.json
+/tmp/tmp.GW1TfkueRu/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/tmp.GW1TfkueRu/LastRecodeAP/LastRecodeAP.dll
+/tmp/tmp.GW1TfkueRu/LastRecodeAP/LastRecodeAP.pdb
+/tmp/tmp.9dkEIZ5xUr/LastRecodeAP/Preview.png
+/tmp/tmp.9dkEIZ5xUr/LastRecodeAP/ModConfig.json
+/tmp/tmp.9dkEIZ5xUr/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/tmp.9dkEIZ5xUr/LastRecodeAP/LastRecodeAP.dll
+/tmp/tmp.9dkEIZ5xUr/LastRecodeAP/LastRecodeAP.pdb
+/tmp/tmp.G2TVhEEXpD/LastRecodeAP/Preview.png
+/tmp/tmp.G2TVhEEXpD/LastRecodeAP/ModConfig.json
+/tmp/tmp.G2TVhEEXpD/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/tmp.G2TVhEEXpD/LastRecodeAP/LastRecodeAP.dll
+/tmp/tmp.G2TVhEEXpD/LastRecodeAP/LastRecodeAP.pdb
+/tmp/tmp.XU692G8MZ4/LastRecodeAP/Preview.png
+/tmp/tmp.XU692G8MZ4/LastRecodeAP/ModConfig.json
+/tmp/tmp.XU692G8MZ4/LastRecodeAP/LastRecodeAP.deps.json
+/tmp/tmp.XU692G8MZ4/LastRecodeAP/LastRecodeAP.dll
+/tmp/tmp.XU692G8MZ4/LastRecodeAP/LastRecodeAP.pdb
