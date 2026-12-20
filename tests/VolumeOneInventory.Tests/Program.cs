@@ -1,5 +1,5 @@
 using System.Buffers.Binary;
-using LastRecodeAP;
+using LastRecodeDoc;
 
 var tests = new (string Name, Action Run)[]
 {

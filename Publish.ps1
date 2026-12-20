@@ -162,8 +162,8 @@ param (
     $UseScriptDirectory=$True,
 
     ## => User Config <= ## 
-    $ProjectPath = "LastRecodeAP.csproj",
-    $PackageName = "LastRecodeAP",
+    $ProjectPath = "LastRecodeDoc.csproj",
+    $PackageName = "LastRecodeDoc",
     $PublishOutputDir = "Publish/ToUpload",
 
     ## => User: Delta Config
@@ -180,7 +180,7 @@ param (
 
     $GameBananaItemId = 333681, # From mod page URL.
 
-    $NuGetPackageId = "LastRecodeAP",
+    $NuGetPackageId = "LastRecodeDoc",
     $NuGetFeedUrl = "https://packages.sewer56.moe/v3/index.json",
     $NuGetAllowUnlisted = $False,
 

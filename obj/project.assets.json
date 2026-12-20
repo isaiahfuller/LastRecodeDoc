@@ -103,9 +103,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/ifuller/Development/LastRecodeAP/LastRecodeAP.csproj",
-      "projectName": "LastRecodeAP",
-      "projectPath": "/home/ifuller/Development/LastRecodeAP/LastRecodeAP.csproj",
+      "projectUniqueName": "/home/ifuller/Development/LastRecodeAP/LastRecodeDoc.csproj",
+      "projectName": "LastRecodeDoc",
+      "projectPath": "/home/ifuller/Development/LastRecodeAP/LastRecodeDoc.csproj",
       "packagesPath": "/home/ifuller/.nuget/packages/",
       "outputPath": "/home/ifuller/Development/LastRecodeAP/obj/",
       "projectStyle": "PackageReference",

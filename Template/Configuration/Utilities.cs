@@ -1,6 +1,6 @@
 ﻿using System.Diagnostics;
 
-namespace LastRecodeAP.Template.Configuration;
+namespace LastRecodeDoc.Template.Configuration;
 
 public class Utilities
 {

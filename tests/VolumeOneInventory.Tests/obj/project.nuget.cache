@@ -2,7 +2,7 @@
   "version": 2,
   "dgSpecHash": "GIo3xh5lqOM=",
   "success": true,
-  "projectFilePath": "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj",
+  "projectFilePath": "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj",
   "expectedPackageFiles": [
     "/home/ifuller/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
   ],

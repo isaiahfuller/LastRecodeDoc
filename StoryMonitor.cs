@@ -1,4 +1,4 @@
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 internal readonly record struct StoryPair(byte Selector, byte Event);
 

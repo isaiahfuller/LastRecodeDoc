@@ -1,7 +1,7 @@
 using System.Buffers.Binary;
 using System.Numerics;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 internal readonly record struct PartySnapshot(nint Campaign, ulong Extra, ulong Busy, ulong Online);
 

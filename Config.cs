@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
-using LastRecodeAP.Template.Configuration;
+using LastRecodeDoc.Template.Configuration;
 
-namespace LastRecodeAP.Configuration;
+namespace LastRecodeDoc.Configuration;
 
 public class Config : Configurable<Config>
 {

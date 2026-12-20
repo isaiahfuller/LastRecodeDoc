@@ -2,7 +2,7 @@ using System;
 using System.Buffers.Binary;
 using System.Runtime.InteropServices;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 /// <summary>
 /// Windows x64 Volume 1 memory access. Only F9 writes the three party masks.

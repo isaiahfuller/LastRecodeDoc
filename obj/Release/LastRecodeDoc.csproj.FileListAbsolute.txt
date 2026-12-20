@@ -1,0 +1,15 @@
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeDoc/Preview.png
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeDoc/ModConfig.json
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeDoc/LastRecodeDoc.deps.json
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeDoc/LastRecodeDoc.dll
+/home/ifuller/Desktop/Reloaded-II - hackGU/Mods/LastRecodeDoc/LastRecodeDoc.pdb
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.csproj.AssemblyReference.cache
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.GeneratedMSBuildEditorConfig.editorconfig
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.AssemblyInfoInputs.cache
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.AssemblyInfo.cs
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.csproj.CoreCompileInputs.cache
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.sourcelink.json
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.dll
+/home/ifuller/Development/LastRecodeAP/obj/Release/refint/LastRecodeDoc.dll
+/home/ifuller/Development/LastRecodeAP/obj/Release/LastRecodeDoc.pdb
+/home/ifuller/Development/LastRecodeAP/obj/Release/ref/LastRecodeDoc.dll

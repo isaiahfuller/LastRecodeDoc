@@ -3,7 +3,7 @@ using System.Buffers.Binary;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 /// <summary>A category-qualified inventory ID; IDs overlap between equipment types and items.</summary>
 internal readonly record struct ItemKey(byte Category, ushort Id)

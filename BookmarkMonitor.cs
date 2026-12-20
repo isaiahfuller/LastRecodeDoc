@@ -1,6 +1,6 @@
 using System.Buffers.Binary;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 internal sealed class BookmarkMonitor
 {

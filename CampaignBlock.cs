@@ -1,6 +1,6 @@
 using System.Buffers.Binary;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 // S is the static campaign pointer, independent of the inventory's main2 pointer.
 internal readonly record struct CampaignBlock(nint Campaign, byte[] Bytes)

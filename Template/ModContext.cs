@@ -1,7 +1,7 @@
 ﻿using Reloaded.Mod.Interfaces;
-using LastRecodeAP.Configuration;
+using LastRecodeDoc.Configuration;
 
-namespace LastRecodeAP.Template;
+namespace LastRecodeDoc.Template;
 
 /// <summary>
 /// Represents information passed in from the mod loader template to the implementing mod.

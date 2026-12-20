@@ -1,4 +1,4 @@
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 internal static class StoryEvents
 {

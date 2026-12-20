@@ -1,9 +1,9 @@
 ﻿using System.Runtime.InteropServices;
-using LastRecodeAP.Configuration;
-using LastRecodeAP.Template;
+using LastRecodeDoc.Configuration;
+using LastRecodeDoc.Template;
 using Reloaded.Mod.Interfaces;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 public class Mod : ModBase
 {
@@ -26,7 +26,7 @@ public class Mod : ModBase
     private static extern uint GetWindowThreadProcessId(nint window, out uint processId);
     private readonly object _gate = new();
     private readonly ILogger? _logger;
-    private readonly string _prefix = "[LastRecodeAP]";
+    private readonly string _prefix = "[LastRecodeDoc]";
     private Timer? _timer;
     private int _intervalMs;
     private string? _status;

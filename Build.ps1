@@ -20,5 +20,5 @@ if ([string]::IsNullOrWhiteSpace($mods)) {
 }
 
 # Pass the path only to this build, leaving the caller's environment unchanged.
-dotnet build "$PSScriptRoot/LastRecodeAP.csproj" -c Release "-p:RELOADEDIIMODS=$mods"
+dotnet build "$PSScriptRoot/LastRecodeDoc.csproj" -c Release "-p:RELOADEDIIMODS=$mods"
 exit $LASTEXITCODE

@@ -1,16 +1,16 @@
-# LastRecodeAP — Volume 1 item logger
+# LastRecodeDoc — Volume 1 item logger
 
 A Reloaded-II mod for `.hack//G.U. Last Recode` **Vol. 1: Rebirth**. It reads inventory using layouts from `.hack G.U. Last Recode v5.6.CT` without requiring Cheat Engine. **F9 writes party availability flags.**
 
 ## Build and run
 
-1. Install the .NET 9 SDK or a newer compatible SDK. In PowerShell, run `Copy-Item .env.example .env` once, then edit `.env` to set `RELOADEDIIMODS` to the full path of your Reloaded-II `Mods` directory. Run `./Build.ps1` to build Release into `Mods/LastRecodeAP`.
+1. Install the .NET 9 SDK or a newer compatible SDK. In PowerShell, run `Copy-Item .env.example .env` once, then edit `.env` to set `RELOADEDIIMODS` to the full path of your Reloaded-II `Mods` directory. Run `./Build.ps1` to build Release into `Mods/LastRecodeDoc`.
 
-   An existing `RELOADEDIIMODS` environment variable takes precedence over `.env`. Only `Build.ps1` reads the file. With the environment variable set, you can also run `dotnet build LastRecodeAP.csproj -c Release` directly.
+   An existing `RELOADEDIIMODS` environment variable takes precedence over `.env`. Only `Build.ps1` reads the file. With the environment variable set, you can also run `dotnet build LastRecodeDoc.csproj -c Release` directly.
 
 2. In Reloaded-II, enable version 1.0.1 for `hackGU.exe`. Reloaded.SharedLib.Hooks is no longer needed. Enable the console and launch through the loader.
 3. Confirm the console says `Idle`. Load your Volume 1 save and wait until you have control of your character. No inventory reads or module scans run while idle.
-4. With the game focused, press **F8** to start. Look for `Watching Volume 1 inventory.` Pick up a Health Drink and check for `[LastRecodeAP] [Vol. 1] Acquired Item: Health Drink (ID 0) x1`.
+4. With the game focused, press **F8** to start. Look for `Watching Volume 1 inventory.` Pick up a Health Drink and check for `[LastRecodeDoc] [Vol. 1] Acquired Item: Health Drink (ID 0) x1`.
 5. **Press F8 again before loading another save or switching volumes.** Wait for `Idle`. Restart after loading to establish a fresh baseline.
 
 The default inventory polling interval is 250 ms (configurable from 50–5000 ms). Each start or inventory pointer change establishes a new baseline. A failed read or missing signature stops logging until you press F8 again.

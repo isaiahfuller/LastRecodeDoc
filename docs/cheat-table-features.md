@@ -1,6 +1,6 @@
-# Cheat table features for LastRecodeAP
+# Cheat table features for LastRecodeDoc
 
-LastRecodeAP currently logs **net item and equipment gains in Volume 1**. The closest extensions are equipment ability tracking, mission summaries and side-campaign milestones. All three can use read-only snapshots without running Cheat Engine or changing gameplay.
+LastRecodeDoc currently logs **net item and equipment gains in Volume 1**. The closest extensions are equipment ability tracking, mission summaries and side-campaign milestones. All three can use read-only snapshots without running Cheat Engine or changing gameplay.
 
 This inventory covers the static entries and the records created by the four `VolN Script` Lua scripts in `.hack G.U. Last Recode v5.6.CT`. The volume numbers below are **1** Rebirth, **2** Reminisce, **3** Redemption and **4** Reconnection. Coverage means the table defines the feature, not that it has been verified in-game or implemented in the mod. Slot counts come from the scripts' loop bounds.
 

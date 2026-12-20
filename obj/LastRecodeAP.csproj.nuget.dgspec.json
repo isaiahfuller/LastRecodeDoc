@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/ifuller/Development/LastRecodeAP/LastRecodeAP.csproj": {}
+    "/home/ifuller/Development/LastRecodeDoc/LastRecodeDoc.csproj": {}
   },
   "projects": {
-    "/home/ifuller/Development/LastRecodeAP/LastRecodeAP.csproj": {
+    "/home/ifuller/Development/LastRecodeDoc/LastRecodeDoc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/ifuller/Development/LastRecodeAP/LastRecodeAP.csproj",
-        "projectName": "LastRecodeAP",
-        "projectPath": "/home/ifuller/Development/LastRecodeAP/LastRecodeAP.csproj",
+        "projectUniqueName": "/home/ifuller/Development/LastRecodeDoc/LastRecodeDoc.csproj",
+        "projectName": "LastRecodeDoc",
+        "projectPath": "/home/ifuller/Development/LastRecodeDoc/LastRecodeDoc.csproj",
         "packagesPath": "/home/ifuller/.nuget/packages/",
-        "outputPath": "/home/ifuller/Development/LastRecodeAP/obj/",
+        "outputPath": "/home/ifuller/Development/LastRecodeDoc/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/ifuller/.nuget/NuGet/NuGet.Config"

@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace LastRecodeAP;
+namespace LastRecodeDoc;
 
 /// <summary>English names transcribed from the Volume 1 sections of Last Recode v5.6.CT.</summary>
 internal static class VolumeOneNames

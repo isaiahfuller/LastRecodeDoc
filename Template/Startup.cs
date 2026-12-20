@@ -5,10 +5,10 @@
 
 using Reloaded.Mod.Interfaces;
 using Reloaded.Mod.Interfaces.Internal;
-using LastRecodeAP.Template.Configuration;
-using LastRecodeAP.Configuration;
+using LastRecodeDoc.Template.Configuration;
+using LastRecodeDoc.Configuration;
 
-namespace LastRecodeAP.Template;
+namespace LastRecodeDoc.Template;
 
 public class Startup : IMod
 {

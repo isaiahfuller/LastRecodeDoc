@@ -1,7 +1,7 @@
 ﻿using Reloaded.Mod.Interfaces;
-using LastRecodeAP.Configuration;
+using LastRecodeDoc.Configuration;
 
-namespace LastRecodeAP.Template.Configuration;
+namespace LastRecodeDoc.Template.Configuration;
 
 public class Configurator : IConfiguratorV3
 {

@@ -1,7 +1,7 @@
 ﻿using Reloaded.Mod.Interfaces;
-using LastRecodeAP.Configuration;
+using LastRecodeDoc.Configuration;
 
-namespace LastRecodeAP.Template.Configuration;
+namespace LastRecodeDoc.Template.Configuration;
 
 /// <summary>
 /// Creates the various different configurations used by the mod.

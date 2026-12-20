@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj": {}
+    "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj": {}
   },
   "projects": {
-    "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj": {
+    "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj",
+        "projectUniqueName": "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj",
         "projectName": "VolumeOneInventory.Tests",
-        "projectPath": "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj",
+        "projectPath": "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/VolumeOneInventory.Tests.csproj",
         "packagesPath": "/home/ifuller/.nuget/packages/",
-        "outputPath": "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/obj/",
+        "outputPath": "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/ifuller/Development/LastRecodeAP/tests/VolumeOneInventory.Tests/NuGet.Config",
+          "/home/ifuller/Development/LastRecodeDoc/tests/VolumeOneInventory.Tests/NuGet.Config",
           "/home/ifuller/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [

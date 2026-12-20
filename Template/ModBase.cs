@@ -1,6 +1,6 @@
-﻿using LastRecodeAP.Configuration;
+﻿using LastRecodeDoc.Configuration;
 
-namespace LastRecodeAP.Template;
+namespace LastRecodeDoc.Template;
 
 /// <summary>
 /// Base class for implementing mod functionality.
