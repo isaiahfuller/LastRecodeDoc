@@ -11,6 +11,8 @@ var tests = new (string Name, Action Run)[]
     ("Story reads dereference S and reject pointer changes", StoryReads),
     ("Story monitor reports baselines, changes and recovery", StoryChanges),
     ("Story names respect stack boundaries and skipped event IDs", StoryNames),
+    ("Bookmarks stop at the first blank or 160 records", BookmarkReads),
+    ("Bookmark grants ignore shifts, status changes and new baselines", BookmarkChanges),
     ("Unchanged baseline has no gains", Baseline),
     ("New keys and positive quantity deltas are gains", PositiveGains),
     ("Gains sort by category then numeric ID", SortedGains),
@@ -136,6 +138,67 @@ static void PartyLogging()
     monitor.Observe(null, log.Add);
     monitor.Observe(first, log.Add);
     Equal(6, log.Count);
+}
+
+static void BookmarkReads()
+{
+    const int module = 0x10000000, campaign = 0x279E96C0;
+    var bytes = new byte[160 * 8];
+    bool Read(nint address, byte[] buffer, int length)
+    {
+        if (address == module + 0xF7BCB0)
+            BinaryPrimitives.WriteInt64LittleEndian(buffer, campaign);
+        else
+        {
+            Equal((nint)0x27A047F0, address);
+            Equal(0x500, length);
+            bytes.CopyTo(buffer, 0);
+        }
+        return true;
+    }
+    var monitor = new BookmarkMonitor();
+    var logs = new List<string>();
+    void Poll() => monitor.Observe(BookmarkMonitor.Read(module, 0x1000000, Read), logs.Add);
+    Array.Fill(bytes, byte.MaxValue);
+    Poll();
+    BinaryPrimitives.WriteUInt32LittleEndian(bytes.AsSpan(8), 42);
+    Poll();
+    Equal(0, logs.Count);
+    for (uint i = 0; i < 160; i++)
+        BinaryPrimitives.WriteUInt32LittleEndian(bytes.AsSpan((int)i * 8), i);
+    Poll();
+    Equal(160, logs.Count);
+    Equal(true, logs[^1].Contains("ID 159,"));
+}
+
+static void BookmarkChanges()
+{
+    var monitor = new BookmarkMonitor();
+    var logs = new List<string>();
+    var bytes = new byte[160 * 8];
+    Array.Fill(bytes, byte.MaxValue);
+    void Poll(int campaign = 1) => monitor.Observe(new CampaignBlock(campaign, bytes), logs.Add);
+    BinaryPrimitives.WriteUInt32LittleEndian(bytes, 4);
+    Poll();
+    BinaryPrimitives.WriteUInt32LittleEndian(bytes.AsSpan(4), 1);
+    Poll();
+    Array.Copy(bytes, 0, bytes, 8, 8);
+    BinaryPrimitives.WriteUInt32LittleEndian(bytes, 0x13);
+    BinaryPrimitives.WriteUInt32LittleEndian(bytes.AsSpan(4), 0);
+    Poll();
+    Equal(1, logs.Count);
+    Equal("Acquired Bookmark: (ID 19, status 0x00000000)", logs[0]);
+    bytes[0] = 20;
+    Poll(2);
+    monitor.Reset();
+    bytes[0] = 21;
+    Poll(2);
+    monitor.Observe(null, logs.Add);
+    monitor.Observe(null, logs.Add);
+    bytes[0] = 22;
+    Poll(2);
+    Equal(2, logs.Count);
+    Equal(true, logs[1].Contains("unavailable"));
 }
 
 static void Baseline()

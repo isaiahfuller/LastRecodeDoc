@@ -174,6 +174,16 @@ public sealed class VolumeOneMemory
         }
     }
 
+    internal CampaignBlock? ReadBookmarks()
+    {
+        lock (_gate)
+        {
+            if (_moduleBase == 0 || GetModuleHandle(ModuleName) != _moduleBase) return null;
+            var block = BookmarkMonitor.Read(_moduleBase, _moduleSize, Read);
+            return GetModuleHandle(ModuleName) == _moduleBase ? block : null;
+        }
+    }
+
     // F9 also works before inventory logging starts, without a signature scan.
     internal PartySnapshot? ReadParty()
     {

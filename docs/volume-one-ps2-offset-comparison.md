@@ -24,6 +24,35 @@ Both offsets use the BGM/movies delta `0x9EBF70`. The PS2 notes explicitly speci
 
 **Historical projection:** The Lucky Animals/Chim Kicker delta `0x9EBD50` predicted `S + 0x1C3E8` and `S + 0x1C3F8`. The story monitor no longer reads these offsets.
 
+## Chaos Gate bookmarks
+
+PC memory tests place the list at `S + 0x1B130`. Read at most 160 eight-byte records (last starts at `S + 0x1B628`, exclusive end `S + 0x1B630`). Each starts with a little-endian 32-bit bookmark ID. Stop at the **first** `0xFFFFFFFF`: the game ignores populated records beyond a gap. Report the remaining four bytes at `+4` as raw little-endian status; the mission and NEW bits are not verified.
+
+Peaceful Leading Freedom is ID `4`. A later capture showed `0x13` in the first slot and `4` at `S + 0x1B138` with status `1`. Insertion can shift existing entries, so compare IDs rather than slot positions. The keyword triple at `S + 0x1B632/34/36` held the earlier destination's word indices `[11, 27, 21]`, not the new bookmark ID.
+
+## Area Words
+
+Individual words are stored as bitflags, separate from inventory items and bookmark records. Each of the three word positions has its own zero-based index. The PS2 notes label the two sets **Unlocked** and **Usable**. Both sets gained the same bits in the PC captures, so we have not verified when their meanings differ. F8 does not monitor individual words.
+
+| State    | Word position | PS2 base   | Last Recode base |
+| -------- | ------------- | ---------- | ---------------- |
+| Unlocked | First         | `0xA073A0` | `S + 0x1B070`    |
+| Unlocked | Second        | `0xA073C0` | `S + 0x1B090`    |
+| Unlocked | Third         | `0xA073E0` | `S + 0x1B0B0`    |
+| Usable   | First         | `0xA07400` | `S + 0x1B0D0`    |
+| Usable   | Second        | `0xA07420` | `S + 0x1B0F0`    |
+| Usable   | Third         | `0xA07440` | `S + 0x1B110`    |
+
+All six bases share delta `0x9EC330`. For word index `i`, read the byte at `base + (i >> 3)` and test the mask `1 << (i & 7)`. Bit 0 is the least significant bit. Other words can share the byte, so test the mask rather than comparing the entire byte.
+
+**Observed grant: Δ Peaceful Leading Freedom.** Bookmark ID `4` appeared alongside these changes. The indices are decimal and refer to individual words, not the bookmark ID.
+
+| Word     | Index | Unlocked byte | Usable byte   | Change in both bytes |
+| -------- | ----: | ------------- | ------------- | -------------------- |
+| Peaceful |    11 | `S + 0x1B071` | `S + 0x1B0D1` | `00 → 08`            |
+| Leading  |    27 | `S + 0x1B093` | `S + 0x1B0F3` | `00 → 08`            |
+| Freedom  |    21 | `S + 0x1B0B2` | `S + 0x1B112` | `00 → 20`            |
+
 ## Side campaigns and resources
 
 | Field                                          | PS2                 | PC (CT)                                                         | Width PS2 / PC |

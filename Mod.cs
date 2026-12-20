@@ -10,6 +10,7 @@ public class Mod : ModBase
     private readonly VolumeOneMemory _memory = new();
     private readonly LoggingSwitch _logging = new();
     private readonly StoryMonitor _story = new();
+    private readonly BookmarkMonitor _bookmarks = new();
     private readonly PartyMonitor _party = new();
     private readonly FocusedKey _enablePartyKey = new();
     private const int F9 = 0x78;
@@ -84,9 +85,11 @@ public class Mod : ModBase
                 if (_previous is null || _inventoryBase != inventoryBase)
                 {
                     _story.Reset();
+                    _bookmarks.Reset();
                     _party.Reset();
                 }
                 _story.Observe(_memory.ReadStory(), LogVolume);
+                _bookmarks.Observe(_memory.ReadBookmarks(), LogVolume);
                 _party.Observe(_memory.ReadParty(), LogVolume);
                 var current = VolumeOneInventory.Decode(items, equipment);
                 var previous = _previous;

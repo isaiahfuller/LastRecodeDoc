@@ -21,6 +21,12 @@ F8 also starts the [verified BGM/movies story monitor](docs/volume-one-ps2-offse
 
 The console reports the initial event and subsequent changes. It reports the current event again when the campaign pointer changes or a failed read recovers. Short states can be missed. A story read failure alone does not stop inventory logging.
 
+## Bookmarks
+
+Bookmarks identify complete destinations. Individual [Area Words](docs/volume-one-ps2-offset-comparison.md#area-words) are stored separately as bitflags and are not logged by F8.
+
+F8 also watches the [Chaos Gate bookmark list](docs/volume-one-ps2-offset-comparison.md#chaos-gate-bookmarks) without writing. New IDs log once per gain, e.g. `Acquired Bookmark: Peaceful Leading Freedom (ID 4, status 0x00000000)`. Reordering and status changes alone do not count. Starting, changing inventory or campaign pointers, and recovering from a failed bookmark read establish a silent baseline. A failed bookmark read does not stop inventory logging.
+
 ## Party availability
 
 **F8** monitors the three masks without writing. **F9** sets Extra and Online to `1` and Busy to `0` for named party slots only. It preserves the current bits for unnamed and unknown slots, verifies the named slots and prints the full snapshot, even with logging off. The game can change the flags again. Back up your save and press F9 only after loading Volume 1 and regaining control.

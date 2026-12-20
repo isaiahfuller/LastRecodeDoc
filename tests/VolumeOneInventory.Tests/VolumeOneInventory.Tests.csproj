@@ -9,6 +9,7 @@
   <ItemGroup>
     <Compile Include="../../LoggingSwitch.cs" Link="LoggingSwitch.cs" />
     <Compile Include="../../CampaignBlock.cs" Link="CampaignBlock.cs" />
+    <Compile Include="../../BookmarkMonitor.cs" Link="BookmarkMonitor.cs" />
     <Compile Include="../../PartyMonitor.cs" Link="PartyMonitor.cs" />
     <Compile Include="../../StoryMonitor.cs" Link="StoryMonitor.cs" />
     <Compile Include="../../StoryEvents.cs" Link="StoryEvents.cs" />
