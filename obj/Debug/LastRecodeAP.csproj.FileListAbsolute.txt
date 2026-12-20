@@ -1,8 +1,0 @@
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.csproj.AssemblyReference.cache
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.GeneratedMSBuildEditorConfig.editorconfig
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.AssemblyInfoInputs.cache
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.AssemblyInfo.cs
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.csproj.CoreCompileInputs.cache
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.dll
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/refint/LastRecodeDoc.dll
-/home/ifuller/Development/LastRecodeDoc/obj/Debug/LastRecodeDoc.pdb
